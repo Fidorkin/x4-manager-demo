@@ -121,7 +121,16 @@ body[data-demo-page] dialog.mode-dialog::backdrop{background:rgba(0,0,0,.55)}
 
 body[data-demo-page] .demo-welcome[open]{display:grid;gap:12px}.demo-welcome h2{text-align:center}.demo-welcome label{display:grid;gap:5px}.demo-welcome input,.demo-welcome button{width:100%;box-sizing:border-box}.demo-welcome input{padding:10px}.demo-welcome button{min-height:38px}
 
-.demo-welcome .demo-welcome-languages{display:flex;gap:8px;margin-top:8px;padding-top:12px;border-top:1px solid var(--border,#777);width:100%}.demo-welcome .demo-welcome-languages button{flex:1;min-width:0;width:auto}
+.demo-welcome .demo-welcome-languages{display:flex;gap:8px;margin-top:8px;padding:0 0 12px;border:0;width:100%}.demo-welcome .demo-welcome-languages button{flex:1;min-width:0;width:auto}
+.demo-welcome-divider{width:100%;border-top:1px solid var(--border,#777)}
+.demo-welcome-consent{display:grid;gap:8px;width:100%;font-size:13px;line-height:1.45}
+.demo-welcome .demo-welcome-consent-label{display:flex;grid-template:none;align-items:flex-start;gap:9px;cursor:pointer}
+.demo-welcome-consent-label input{flex:0 0 16px;width:16px;height:16px;margin:3px 0 0;accent-color:var(--accent)}
+.demo-consent-details-toggle{width:max-content;max-width:100%;padding:0;border:0;background:transparent;color:var(--accent);font:inherit;text-align:left;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
+.demo-consent-details{padding:9px 10px;border:1px solid var(--border);border-radius:5px;color:var(--muted);font-size:12px;line-height:1.45}
+.demo-consent-details p{margin:0 0 6px}.demo-consent-details ul{margin:0 0 8px;padding-left:20px}.demo-consent-details li+li{margin-top:5px}.demo-consent-details .demo-consent-ip-note{margin:0}
+.demo-welcome .demo-consent-warning{margin:0;color:var(--danger,#d14343);font-size:12px}
+.demo-welcome[open].is-expanded{top:var(--demo-welcome-top);bottom:auto;left:0;right:0;margin:0 auto}
 
 .demo-welcome .demo-password-row{position:relative;display:flex;align-items:center}.demo-welcome .demo-password-row input{padding-right:44px}.demo-welcome .demo-password-eye{position:absolute;right:4px;width:36px;min-height:32px;padding:6px;display:grid;place-items:center;background:transparent;color:inherit;border:0;cursor:pointer}.demo-password-eye svg{width:22px;height:22px}
 
