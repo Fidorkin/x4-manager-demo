@@ -43,6 +43,7 @@ function render(template, endpoint, page, route) {
     // Only the shared translation script and the preview adapter may run.
     html = html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, "");
     html = html.replace(/<html lang="ru">/g,'<html lang="en">');
+    html = html.replace(/<title>[^<]*<\/title>/i, "<title>X4 Manager Demo</title>");
     html = html.replace("<body>", '<body data-demo-page="'+route+'" data-manager-version="'+version+'">');
     html = html.replace("</head>", '<link rel="stylesheet" href="/static/demo.css?v='+assetVersion+'">\n</head>');
     html = html.replace("</body>", '<script src="/static/i18n.js?v='+assetVersion+'"></script>\n<script src="/static/card_layout.js?v='+assetVersion+'"></script>\n<script src="/static/menu-layout.js?v='+assetVersion+'"></script>\n<script src="/static/demo.js?v='+assetVersion+'"></script>\n<script src="/static/visits.js?v='+assetVersion+'"></script>\n</body>');
@@ -74,5 +75,5 @@ for(const lang of ["ru","en"]){
     writeFileSync(join(out,"static","locales",lang+".json"),JSON.stringify({...locale,...extra[lang]},null,2));
 }
 writeFileSync(join(out,"_headers"),readLocal("headers.txt"));
-writeFileSync(join(out,"404.html"),'<!doctype html><meta charset="utf-8"><title>X4 Manager — 404</title><p>404 — Page not found</p><a href="/">X4 Manager</a>');
+writeFileSync(join(out,"404.html"),'<!doctype html><meta charset="utf-8"><title>X4 Manager Demo — 404</title><p>404 — Page not found</p><a href="/">X4 Manager Demo</a>');
 console.log("Built "+routes.length+" public preview pages for Manager "+version);
