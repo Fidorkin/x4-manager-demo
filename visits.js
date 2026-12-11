@@ -62,7 +62,7 @@
     detailTitle.textContent=isRu?"Для подсчёта статистики передаются:":"The following data is sent for visit statistics:";
     detailBrowser.textContent=isRu?"Случайный ID браузера, сохранённый в браузере, — чтобы считать уникальные браузеры.":"A random browser ID stored in your browser, to count distinct browsers.";
     detailVisit.textContent=isRu?"Случайный ID визита и дата — чтобы считать посещения. Новая сессия начинается после 30 минут бездействия.":"A random visit ID and date, to count visits. A new session starts after 30 minutes of inactivity.";
-    detailIp.textContent=isRu?"IP-адрес используется Cloudflare временно для ограничения частоты запросов и не сохраняется в статистике посещений. Имя, пароль, модель принтера и регион в эту статистику не отправляются.":"Cloudflare uses the IP address temporarily to limit request frequency; it is not stored in visit statistics. Your name, password, printer model and region are not sent in this statistics request.";
+    detailIp.textContent=isRu?"IP-адрес используется Cloudflare для ограничения частоты запросов и определения страны. В статистике сохраняется код страны, IP-адрес не сохраняется. Имя, пароль и модель принтера не отправляются.":"Cloudflare uses the IP address to limit request frequency and estimate the country. Visit statistics store the country code without the IP address. Your name, password and printer model are not sent.";
     warning.textContent=isRu?"Чтобы войти в демо-аккаунт, согласитесь на сбор статистики посещений.":"To sign in to the demo account, agree to the collection of visit statistics.";
   }
 
